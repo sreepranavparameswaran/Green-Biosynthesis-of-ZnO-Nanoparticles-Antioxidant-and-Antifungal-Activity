@@ -1,0 +1,6 @@
+assay,zno_np_ic50_mean_ug_ml,zno_np_ic50_sd_ug_ml,standard_ic50_mean_ug_ml,standard_ic50_sd_ug_ml,standard_antioxidant,mean_ic50_difference_ug_ml,n
+DPPH,53.71,1.75,28.3,0.75,Ascorbic acid,25.41,3
+ABTS,58.39,1.77,32.67,0.85,BHT,25.72,3
+Nitric oxide,60.99,1.9,35.47,0.9,Ascorbic acid,25.52,3
+Hydroxyl radical,62.88,1.77,39.4,0.85,BHT,23.48,3
+Superoxide radical,56.39,1.77,30.17,0.85,Ascorbic acid,26.22,3

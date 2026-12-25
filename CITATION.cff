@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the associated publication when using the study design, data summaries, or research findings documented here."
+title: "Green Synthesis of ZnO Nanoparticles Using Candida albicans CA26: Antioxidant and Antifungal Activity against Nannizzia incurvata"
+type: article
+authors:
+  - family-names: Selokar
+    given-names: Yajurved N
+  - family-names: Pranav
+    given-names: Parameswaran Sree
+  - family-names: Thakare
+    given-names: Rakesh U
+year: 2025
+doi: 10.1007/s12668-025-02247-0
+url: "https://doi.org/10.1007/s12668-025-02247-0"
+journal: "BioNanoScience"
+volume: "15"
+pages: "596"

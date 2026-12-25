@@ -1,0 +1,6 @@
+antifungal_agent	MIC_ug_mL	MIC50_ug_mL	two_x_MIC_ug_mL	MIC_range_ug_mL	geometric_mean_MIC_ug_mL
+Biogenic ZnO NPs	0.96	0.86	1.07	0.0625-64	0.428
+Fluconazole	0.99	0.67	1.87	0.125-65	0.269
+Miconazole	0.98	0.81	1.5	0.125	0.332
+Clotrimazole	0.99	0.91	1.69	0.125	0.749
+Itraconazole	0.97	0.81	1.61	0.125	0.897

@@ -1,0 +1,12 @@
+parameter	value	unit
+mean_hydrodynamic_diameter	357.6 +/- 119.1	nm
+mode_size	298.1	nm
+Z_average	428.7	nm
+PDI	0.889	dimensionless
+zeta_potential	-32.0	mV
+electrophoretic_mobility	-0.000248	cm2/V.s
+measurement_temperature	25	C
+scattering_angle	173	degree
+medium_viscosity	0.895	mPa.s
+conductivity	0.258	mS/cm
+electrode_voltage	3.4	V

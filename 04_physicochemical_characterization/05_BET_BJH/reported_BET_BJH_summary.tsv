@@ -1,0 +1,9 @@
+parameter	value	unit
+BET_linear_range	0.05-0.30	P/P0
+BET_slope	131.397	g-1
+BET_intercept	0.1228	g-1
+BET_R_squared	0.99907	dimensionless
+BET_constant_C	11.70	dimensionless
+specific_surface_area	24.24	m2/g
+BJH_total_pore_volume	0.0555	cm3/g
+BJH_average_pore_radius	4.57	nm

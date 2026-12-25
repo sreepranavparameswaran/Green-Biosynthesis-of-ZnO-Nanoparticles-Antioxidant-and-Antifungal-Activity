@@ -1,0 +1,6 @@
+peak_cm-1	appearance	functional_group	molecular_motion	spectrum_context
+3400	strong_broad	O-H_N-H	O-H_and_N-H_stretching	ZnO_plus_SDB
+2920	weak_broad	alkyl_C-H	C-H_stretching	SDB_control
+1630	medium	amide_I_II	C=O_stretching_and_N-H_bending	ZnO_plus_SDB
+1070	medium	C-O	C-O_stretching	Table_1_assignment
+500	strong_sharp	Zn-O	Zn-O_stretching	ZnO_and_ZnO_plus_SDB

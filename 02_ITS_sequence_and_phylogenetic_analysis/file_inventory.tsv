@@ -1,0 +1,24 @@
+current_file_or_group\trecommended_destination\twhat_it_contains
+Candida albicans UNITE Results/UNITE serial BLAST search - output to screen.mhtml\t01_sequence_identification/01_Candida_albicans_CA26/\tSaved BLAST/UNITE search record
+Candida albicans UNITE Results/UNITE serial BLAST search - output to screen.pdf\t01_sequence_identification/01_Candida_albicans_CA26/\tPDF copy of search record
+Candida albicans UNITE Results/Book1.xlsx\t02_reference_sequence_retrieval/01_Candida_albicans_CA26/\tReference sequence or search-result workbook; inspect sheet contents before renaming
+Candida albicans UNITE Results/Tree/allseqcandida.txt\t02_reference_sequence_retrieval/01_Candida_albicans_CA26/\tRetrieved sequence collection; retain original format
+Candida albicans UNITE Results/Tree/allseqcandida.txt.bak\t06_analysis_records/01_Candida_albicans_CA26/\tBackup copy of sequence collection
+Candida albicans UNITE Results/Tree/aligned.meg\t03_multiple_sequence_alignment/01_Candida_albicans_CA26/\tMEGA alignment/project file
+Candida albicans UNITE Results/Tree/aligned.mtsx\t03_multiple_sequence_alignment/01_Candida_albicans_CA26/\tMEGA alignment/session file
+Candida albicans UNITE Results/Tree/candida.nwk\t04_phylogenetic_trees/01_Candida_albicans_CA26/\tNewick phylogenetic tree
+Candida albicans UNITE Results/Tree/tree.pdf and tree.odg\t04_phylogenetic_trees/01_Candida_albicans_CA26/\tTree export and editable drawing
+Candida albicans UNITE Results/Tree/can.jpg and exported SVG/PNG files\t04_phylogenetic_trees/01_Candida_albicans_CA26/\tTree previews/exports; identify final version before selecting
+Nannizzia incurvata UNITE Results/UNITE serial BLAST search - output to screen.mhtml\t01_sequence_identification/02_Nannizzia_incurvata_TI03/\tSaved BLAST/UNITE search record
+Nannizzia incurvata UNITE Results/UNITE serial BLAST search - output to screen.pdf\t01_sequence_identification/02_Nannizzia_incurvata_TI03/\tPDF copy of search record
+Nannizzia incurvata UNITE Results/Nannizzia incurvata UNITE Results.xlsx\t02_reference_sequence_retrieval/02_Nannizzia_incurvata_TI03/\tReference sequence or search-result workbook; inspect sheet contents before renaming
+Nannizzia incurvata UNITE Results/Tree/allsequences.txt\t02_reference_sequence_retrieval/02_Nannizzia_incurvata_TI03/\tRetrieved sequence collection; retain original format
+Nannizzia incurvata UNITE Results/Tree/allsequences.txt.bak\t06_analysis_records/02_Nannizzia_incurvata_TI03/\tBackup copy of sequence collection
+Nannizzia incurvata UNITE Results/Tree/aligned.meg\t03_multiple_sequence_alignment/02_Nannizzia_incurvata_TI03/\tMEGA alignment/project file
+Nannizzia incurvata UNITE Results/Tree/aligned.mtsx\t03_multiple_sequence_alignment/02_Nannizzia_incurvata_TI03/\tMEGA alignment/session file
+Nannizzia incurvata UNITE Results/Tree/nani.nwk\t04_phylogenetic_trees/02_Nannizzia_incurvata_TI03/\tNewick phylogenetic tree
+Nannizzia incurvata UNITE Results/Tree/midpoint rooted itol tree/\t04_phylogenetic_trees/02_Nannizzia_incurvata_TI03/\tiTOL exports, editable tree, and rendered outputs
+Nannizzia incurvata UNITE Results/Tree/MYCOBANK results.docx and related files\t06_analysis_records/02_Nannizzia_incurvata_TI03/\tTaxonomic lookup records and supporting screenshots
+Nannizzia incurvata UNITE Results/Tree/Screenshot*.jpg\t06_analysis_records/02_Nannizzia_incurvata_TI03/\tScreenshots documenting database lookup
+Top-level tree_page-0001 (1).jpg and tree_page-0001 (2).jpg\t05_final_figures/\tFinal panel images: CA26 and TI03 trees; verify which image corresponds to which isolate
+Top-level trees.odg and trees.pdf\t05_final_figures/\tComposite editable figure and PDF export

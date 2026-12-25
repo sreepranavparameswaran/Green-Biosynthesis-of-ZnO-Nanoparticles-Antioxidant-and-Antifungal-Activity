@@ -1,0 +1,3 @@
+isolate_id	organism	sample_type	clinical_context	phenotypic_identification	selected_for_molecular_confirmation	DNA_extraction_method	ITS_accession
+CA26	Candida albicans	Oropharyngeal swab	Oral candidiasis	Colony morphology; Gram staining; germ tube test; LPCB microscopy	Yes	Phenol-chloroform	PV465594.1
+TI03	Nannizzia incurvata	Skin scraping	Dermatophytosis	10% KOH mount; DTM/SDA culture; LPCB microscopy	Yes	HiPurA fungal DNA extraction kit (HiMedia)	PV463161.1
